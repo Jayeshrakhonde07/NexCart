@@ -5,9 +5,9 @@ A modern, responsive e-commerce storefront built with React and Tailwind CSS, fe
 <img width="1915" height="897" alt="image" src="./src/assets/NexCart.png" />
 
 
-🌐 **Live Demo:** _add your deployed URL here_
+🌐 **Live Demo:** [https://nex-cart-3jr.vercel.app/]
 
-💻 **GitHub Repository:** _add your repository URL here_
+💻 **GitHub Repository:** [https://github.com/Jayeshrakhonde07/NexCart.git]
 
 ## 📌 About the Project
 
